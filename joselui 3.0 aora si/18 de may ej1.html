@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ascensor</title>
+</head>
+<body>
+
+<div class="contenedor">
+    <h3>Ascensor</h3>
+    <div id="pantalla">Estás en el piso: 0</div>
+    
+    <button onclick="subir()">Subir</button>
+    <button onclick="bajar()">Bajar</button>
+</div>
+</body>
+<script>
+   let piso = 0
+
+   function subir()
+   {
+    if (piso < 10){
+        piso++
+        ("Estas en el piso" + piso)
+        pantalla.textContent = "Estas en el piso" + piso
+    }
+        else{
+            alert ("Ya estas en el ultimo piso (10)");
+        }
+    }
+   function bajar ()
+   {
+    if (piso > 0){
+    piso--
+("Estas en el piso" + piso)
+pantalla.textContent = "Estas en el piso" + piso
+   }
+   else{
+
+    alert ("Ya estas en el ultimo piso (0)")
+    
+   }
+}
+
+
+    
+    
+
+
+
+ 
+</script>
+</html>
